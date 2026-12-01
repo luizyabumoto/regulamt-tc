@@ -1,5 +1,5 @@
 {
-  "versao": "1.7.2",
+  "versao": "1.7.3",
   "arquivos": [
     {
       "caminho": "icones/icone-256.png",
@@ -27,7 +27,7 @@
     },
     {
       "caminho": "principal.js",
-      "sha256": "d61140fbfb01e1c95b5b2afb9de20663c7bce0b04abc415e6181092891655cca"
+      "sha256": "0c9a98583732e95180418f447053862967de9e383b8cd6fabb53ccbfd340e9cf"
     }
   ]
 }
