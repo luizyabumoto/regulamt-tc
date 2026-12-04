@@ -1,5 +1,5 @@
 // Service worker do app do iPhone: alertas (push) e tela disponível mesmo sem rede.
-const CACHE = "regulamt-tc-v13";
+const CACHE = "regulamt-tc-v14";
 const ARQUIVOS = ["./", "index.html", "estilo.css", "app.js", "manifest.webmanifest", "icones/apple-touch-icon.png", "icones/icone-192.png"];
 
 self.addEventListener("install", (e) => {

@@ -178,3 +178,5 @@ select, .bloco input[type="text"] { width: 100%; padding: 8px 10px; border-radiu
 .hist-origem { font-size: 12px; opacity: .7; }
 .vazio { opacity: .7; padding: 20px 0; }
 #hist-resumo { grid-template-columns: repeat(5, 1fr); }
+.codigo-par { text-align: center; padding: 12px; border: 2px dashed var(--ouro); border-radius: 12px; margin-bottom: 12px; }
+.codigo-num { display: block; font-size: 44px; letter-spacing: .12em; color: var(--ouro); margin: 6px 0; }

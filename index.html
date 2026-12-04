@@ -99,6 +99,16 @@
     <section id="aba-ajustes" class="aba" hidden>
       <div class="titulo-grande"><h1>Ajustes</h1><p class="subtitulo" id="conta"></p></div>
 
+      <h3 class="grupo">Notebook</h3>
+      <div class="cartao-lista ligar-note">
+        <p class="nota-hist" style="margin:0 0 8px">Ligue o notebook <b>uma vez</b>: depois ele se reconecta sozinho, sem senha, sempre que abrir. Digite o código de 6 números que aparece na aba iPhone do notebook.</p>
+        <form id="form-ligar" class="linha-ligar">
+          <input id="in-codigo" inputmode="numeric" pattern="[0-9 ]*" maxlength="7" placeholder="000 000" autocomplete="one-time-code" />
+          <button type="submit" class="botao">Ligar notebook</button>
+        </form>
+        <div id="lista-aparelhos"></div>
+      </div>
+
       <h3 class="grupo">Aparência</h3>
       <div class="segmento" id="seg-tema" role="radiogroup" aria-label="Tema">
         <button type="button" data-tema="auto">Automático</button>

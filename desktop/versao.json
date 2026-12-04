@@ -1,5 +1,5 @@
 {
-  "versao": "1.7.3",
+  "versao": "1.8.0",
   "arquivos": [
     {
       "caminho": "icones/icone-256.png",
@@ -11,15 +11,15 @@
     },
     {
       "caminho": "interface/app.js",
-      "sha256": "c7f7f844d9585c618008e30c2a93accb764f8bcea60fa2e16869a65c9cc7003a"
+      "sha256": "c3e5fc2cd583125f86fa2232779558ab8ecc58a08b62389744b03d9996c6b789"
     },
     {
       "caminho": "interface/estilo.css",
-      "sha256": "55d9a2751b765bc5772b36fdeca7c3f66ae2982d2b6ca6b3b440f04749ea9c33"
+      "sha256": "f3311653d080b184ab9b6580f4dd29219db94fd75b5f7ffb2510d450c4bb79cd"
     },
     {
       "caminho": "interface/index.html",
-      "sha256": "48844c8a8f2da8a29cee1fdabafd14158885565a2013f99aa22e95aa1394f3a4"
+      "sha256": "b5f4ab867fec2aaddd8bfa6da62bb63c4018fbd5840335fb8682ec66ea80d4a1"
     },
     {
       "caminho": "ponte.js",
@@ -27,7 +27,7 @@
     },
     {
       "caminho": "principal.js",
-      "sha256": "0c9a98583732e95180418f447053862967de9e383b8cd6fabb53ccbfd340e9cf"
+      "sha256": "f065d38a1b58593eb06996631e125876e96a2f7b869d00b4a4c87fbd8d09ccf3"
     }
   ]
 }

@@ -312,3 +312,8 @@ a { color: inherit; }
 .topo .logo.peq span { width: 8px; height: 8px; }
 .kpis4 .kpi.largo { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 10px; }
 .alerta-so-class { color: #e07a12; font-weight: 850; }
+.linha-ligar { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.linha-ligar input { font-size: 22px; letter-spacing: .15em; text-align: center; padding: 10px; border-radius: 12px; border: 1px solid var(--linha); background: var(--fundo); color: var(--texto); }
+.aparelho { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; gap: 2px 8px; padding: 10px 0 0; border-top: 1px solid var(--linha); margin-top: 10px; }
+.aparelho small { color: var(--suave); grid-row: 2; }
+.aparelho .mini { grid-row: 1 / 3; grid-column: 2; padding: 6px 12px; min-height: 0; }
