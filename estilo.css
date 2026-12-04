@@ -311,3 +311,4 @@ a { color: inherit; }
 .topo .logo.peq { width: 28px; height: 28px; border-width: 4px; background: transparent; }
 .topo .logo.peq span { width: 8px; height: 8px; }
 .kpis4 .kpi.largo { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 10px; }
+.alerta-so-class { color: #e07a12; font-weight: 850; }
